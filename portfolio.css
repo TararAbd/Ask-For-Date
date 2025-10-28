@@ -1,0 +1,130 @@
+body {
+    background-color: #f8f9fa;
+}
+
+.summary-card {
+    border-left: 4px solid #007bff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+}
+
+.summary-card:hover {
+    transform: translateY(-5px);
+}
+
+.asset-card {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.asset-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.asset-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 15px;
+    border-radius: 8px 8px 0 0;
+}
+
+.asset-symbol {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin: 0;
+}
+
+.asset-name {
+    font-size: 0.9rem;
+    opacity: 0.9;
+    margin: 0;
+}
+
+.asset-body {
+    padding: 15px;
+}
+
+.metric {
+    margin-bottom: 10px;
+}
+
+.metric-label {
+    font-size: 0.85rem;
+    color: #6c757d;
+    margin-bottom: 2px;
+}
+
+.metric-value {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.badge-sector {
+    font-size: 0.75rem;
+    padding: 5px 10px;
+}
+
+.chart-container {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #f8f9fa;
+    border-radius: 5px;
+}
+
+.chart-title {
+    font-size: 0.85rem;
+    color: #6c757d;
+    margin-bottom: 10px;
+}
+
+.chart {
+    display: flex;
+    align-items: flex-end;
+    height: 60px;
+    gap: 2px;
+    padding: 5px 0;
+}
+
+.chart-bar {
+    flex: 1;
+    background: linear-gradient(to top, #007bff, #0056b3);
+    border-radius: 2px 2px 0 0;
+    position: relative;
+    transition: all 0.3s;
+}
+
+.chart-bar:hover {
+    background: linear-gradient(to top, #0056b3, #004085);
+    opacity: 0.8;
+}
+
+.edit-asset-item {
+    padding: 15px;
+    border: 1px solid #dee2e6;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    background-color: #f8f9fa;
+}
+
+.edit-asset-item:hover {
+    background-color: #e9ecef;
+}
+
+.edit-asset-header {
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #495057;
+}
+
+@media (max-width: 768px) {
+    .asset-card {
+        margin-bottom: 15px;
+    }
+    
+    .summary-card {
+        margin-bottom: 10px;
+    }
+}
