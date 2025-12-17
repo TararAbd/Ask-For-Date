@@ -3,24 +3,279 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>For my favorite</title>
+    <title>Bella Pizza - Authentic Italian Pizzeria</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <div class="container">
-        <h2 class="question">Will you go out with me?</h2>
-        <img class="gif" alt="gif" src="first.gif">
-        <div class="btn-group">
-            <button class="yes-btn">Yes</button>
-            <button class="no-btn">No</button>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">🍕 Bella Pizza</div>
+            <ul class="nav-menu">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">☰</button>
         </div>
-    </div>
+    </nav>
 
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Welcome to Bella Pizza</h1>
+            <p class="hero-tagline">Authentic Italian Pizza Made Fresh Daily</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="scrollToSection('#menu')">View Menu</button>
+                <button class="btn btn-secondary" onclick="scrollToSection('#contact')">Order Now</button>
+            </div>
+        </div>
+    </section>
 
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2 class="section-title">Our Signature Pizzas</h2>
+            <p class="section-subtitle">Handcrafted with love, baked to perfection</p>
+            
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <div class="menu-item-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <span class="menu-item-emoji">🍕</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-title">Margherita Classic</h3>
+                        <p class="menu-item-description">Fresh mozzarella, tomato sauce, basil, and extra virgin olive oil</p>
+                        <p class="menu-item-price">$12.99</p>
+                        <button class="btn btn-small">Add to Order</button>
+                    </div>
+                </div>
 
+                <div class="menu-item">
+                    <div class="menu-item-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <span class="menu-item-emoji">🍕</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-title">Pepperoni Supreme</h3>
+                        <p class="menu-item-description">Double pepperoni, mozzarella, and our secret spicy tomato sauce</p>
+                        <p class="menu-item-price">$14.99</p>
+                        <button class="btn btn-small">Add to Order</button>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-image" style="background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);">
+                        <span class="menu-item-emoji">🍕</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-title">BBQ Chicken</h3>
+                        <p class="menu-item-description">Grilled chicken, BBQ sauce, red onions, cilantro, and mozzarella</p>
+                        <p class="menu-item-price">$15.99</p>
+                        <button class="btn btn-small">Add to Order</button>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-image" style="background: linear-gradient(135deg, #84fab0 0%, #8fd3f4 100%);">
+                        <span class="menu-item-emoji">🍕</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-title">Veggie Delight</h3>
+                        <p class="menu-item-description">Bell peppers, mushrooms, olives, onions, tomatoes, and fresh spinach</p>
+                        <p class="menu-item-price">$13.99</p>
+                        <button class="btn btn-small">Add to Order</button>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                        <span class="menu-item-emoji">🍕</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-title">Hawaiian Paradise</h3>
+                        <p class="menu-item-description">Canadian bacon, pineapple, mozzarella, and tomato sauce</p>
+                        <p class="menu-item-price">$14.99</p>
+                        <button class="btn btn-small">Add to Order</button>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-image" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);">
+                        <span class="menu-item-emoji">🍕</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-title">Meat Lover's</h3>
+                        <p class="menu-item-description">Pepperoni, sausage, bacon, ham, and ground beef with extra cheese</p>
+                        <p class="menu-item-price">$16.99</p>
+                        <button class="btn btn-small">Add to Order</button>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                        <span class="menu-item-emoji">🍕</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-title">Quattro Formaggi</h3>
+                        <p class="menu-item-description">Mozzarella, parmesan, gorgonzola, and fontina cheese blend</p>
+                        <p class="menu-item-price">$15.99</p>
+                        <button class="btn btn-small">Add to Order</button>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <div class="menu-item-image" style="background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);">
+                        <span class="menu-item-emoji">🍕</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-title">Spicy Italian</h3>
+                        <p class="menu-item-description">Spicy salami, jalapeños, hot peppers, and pepper jack cheese</p>
+                        <p class="menu-item-price">$15.99</p>
+                        <button class="btn btn-small">Add to Order</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About Bella Pizza</h2>
+                    <p>Since 1985, Bella Pizza has been serving authentic Italian pizza to our community. Our recipes have been passed down through three generations, ensuring that every pizza we make carries the taste of traditional Italian cuisine.</p>
+                    <p>We use only the finest ingredients - from our hand-tossed dough made fresh daily to our imported Italian tomatoes and premium mozzarella cheese. Our wood-fired oven has been with us since day one, giving each pizza that perfect crispy crust and smoky flavor.</p>
+                    <p>Whether you're dining in, taking out, or having your pizza delivered, we guarantee that every bite will transport you straight to the streets of Naples. Come visit us and taste the difference that passion and tradition make!</p>
+                    <button class="btn btn-primary">Learn More</button>
+                </div>
+                <div class="about-image">
+                    <div class="about-image-placeholder">
+                        <span class="about-emoji">👨‍🍳</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">Our Gallery</h2>
+            <p class="section-subtitle">A glimpse into our kitchen and creations</p>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                    <span class="gallery-emoji">🍕</span>
+                </div>
+                <div class="gallery-item" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                    <span class="gallery-emoji">🍽️</span>
+                </div>
+                <div class="gallery-item" style="background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);">
+                    <span class="gallery-emoji">🔥</span>
+                </div>
+                <div class="gallery-item" style="background: linear-gradient(135deg, #84fab0 0%, #8fd3f4 100%);">
+                    <span class="gallery-emoji">🧑‍🍳</span>
+                </div>
+                <div class="gallery-item" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                    <span class="gallery-emoji">🍕</span>
+                </div>
+                <div class="gallery-item" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);">
+                    <span class="gallery-emoji">🍷</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Visit Us</h2>
+            <p class="section-subtitle">We'd love to serve you!</p>
+            
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">📍</div>
+                    <h3>Address</h3>
+                    <p>123 Pizza Street</p>
+                    <p>Little Italy, NY 10012</p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">📞</div>
+                    <h3>Phone</h3>
+                    <p>(555) 123-4567</p>
+                    <p>Call for takeout orders</p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">✉️</div>
+                    <h3>Email</h3>
+                    <p>info@bellapizza.com</p>
+                    <p>hello@bellapizza.com</p>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">🕐</div>
+                    <h3>Hours</h3>
+                    <p>Mon-Thu: 11am - 10pm</p>
+                    <p>Fri-Sat: 11am - 12am</p>
+                    <p>Sunday: 12pm - 9pm</p>
+                </div>
+            </div>
+
+            <div class="cta-section">
+                <h3>Ready to Order?</h3>
+                <p>Call us or visit our restaurant for the best pizza experience!</p>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary">Order Online</button>
+                    <button class="btn btn-secondary">Make a Reservation</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>🍕 Bella Pizza</h3>
+                    <p>Serving authentic Italian pizza since 1985</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Twitter</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for special offers!</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email" class="newsletter-input">
+                        <button class="btn btn-small">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Bella Pizza. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="scroll-to-top" id="scrollToTop" aria-label="Scroll to top">↑</button>
 
     <script src="main.js"></script>
-    
 </body>
 </html>
